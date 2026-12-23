@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Sound Safari</string>
+    <string name="loading_label">Loading your jungle adventure...</string>
+    <string name="start_button">START</string>
+    <string name="create_profile_title">Create Your Explorer Profile</string>
+    <string name="enter_name_label">Enter Your Name</string>
+    <string name="enter_name_hint">Type your name here...</string>
+    <string name="choose_avatar_label">Choose Your Safari Guide</string>
+    <string name="lets_adventure_button">LET\'S ADVENTURE!</string>
+    <string name="error_enter_name">Please enter your explorer name first!</string>
+    <string name="enter_jungle_button">ENTER THE JUNGLE</string>
+    <string name="home_play_map">OPEN SAFARI MAP</string>
+    <string name="home_view_progress">MY PROGRESS</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_badges">Badges</string>
+    <string name="nav_settings">Settings</string>
+    <string name="level_locked_message">Complete the previous level first!</string>
+    <string name="settings_title">Safari Settings</string>
+    <string name="reset_progress_title">Reset Progress?</string>
+    <string name="reset_progress_body">This will reset all your stars, coins, and unlocked levels.</string>
+    <string name="change_name_title">Change Explorer Name</string>
+    <string name="instructions_title">How to Play Sound Safari</string>
+    <string name="instructions_body">1. Choose your safari guide and enter your explorer name.\n2. Tap Vowel Valley and Consonant Canyon to learn letter names, phonics sounds, and words.\n3. Tap the speaker buttons anytime to hear sounds again.\n4. Complete mini-checks and jungle missions to earn Stars and Coins and unlock all 11 levels!</string>
+    <string name="action_cancel">CANCEL</string>
+    <string name="action_save">SAVE</string>
+    <string name="action_reset">RESET</string>
+    <string name="action_got_it">GOT IT!</string>
+</resources>

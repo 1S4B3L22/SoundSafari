@@ -1,0 +1,6 @@
+{
+  "name": "Sound Safari",
+  "description": "Interactive jungle phonics and reading adventure app for kids featuring Vowel Valley, Consonant Canyon, Listening Lagoon, Sound Hunt, and interactive sound missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
